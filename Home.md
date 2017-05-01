@@ -7,5 +7,5 @@ The application is now also open source.
 Previous versions are still available at www.vuplayer.com
 
 Documentation will appear here in due course.
-In the mean time, please enjoy the software.
+In the mean time, please enjoy the software as is.
 
