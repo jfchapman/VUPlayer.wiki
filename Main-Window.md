@@ -25,7 +25,7 @@ Highlighted in green, this displays the current playlist. The playlist can be so
 
 Playlist columns can be shown or hidden by accessing the context menu. Clicking on an already highlighted playlist item will allow certain properties (e.g. Artist, Title, Album) to be edited. Opening up the Track Information dialog allows multiple tracks to be edited at once, and also allows artwork to be chosen.
 ### Visual Display
-Highlighted in purple, this displays one of 5 different visuals:
+Highlighted in purple, this displays one of 5 visuals:
 * Artwork
 * Oscilloscope
 * Spectrum Analyser
