@@ -1,3 +1,4 @@
+## Main Window
 ![Main Application Window](https://github.com/jfchapman/VUPlayer/blob/master/wiki/main_window.png)
 
 The main application window is shown above. The toolbar contains, from left to right:
