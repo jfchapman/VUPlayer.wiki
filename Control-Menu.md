@@ -1,0 +1,29 @@
+## Control Menu
+### Play/Pause
+Starts playing the currently selected track, or pauses playback if currently playing.
+### Stop
+Stops playback.
+### Back
+Selects the previous track in the playlist, or restarts playback at the beginning of the current track, depending on the current playback position.
+### Next
+Selects the next track in the playlist.
+### Skip Backwards
+Skips the current playback position backwards by 5 seconds.
+### Skip Forwards
+Skips the current playback position forwards by 5 seconds.
+### Mute Volume
+Toggles the volume mute on or off.
+### Stop at Track End
+Selects whether to stop playback at the end of the current track.
+### Fade Out
+Fades out the current track and stops playback.
+### Fade to Next Track
+Fades out the current track into the next track in the playlist.
+### Crossfade Tracks
+Toggles the crossfading of tracks on or off. When enabled, the volume level of the current track is monitored, and when it drops to a certain level, it is faded out into the next track in the playlist.
+### Random Play
+Toggles random playback on or off.
+### Repeat Track
+Toggles track repeat on or off.
+### Repeat Playlist
+Toggles playlist repeat on or off.
