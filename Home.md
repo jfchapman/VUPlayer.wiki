@@ -10,6 +10,5 @@ https://github.com/jfchapman/VUPlayer/releases/latest
 From version 4 the application is now open source.
 Previous versions are still available at www.vuplayer.com
 
-Documentation will appear here in due course.
-In the mean time, please enjoy the software as is.
+For documentation on how to use the application, please use the menu on the right.
 
