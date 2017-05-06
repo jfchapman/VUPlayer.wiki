@@ -1,0 +1,22 @@
+## Options
+The Options dialog allows various aspects of the VUPlayer application to be customised.
+### General
+![General Options](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_general.png)
+
+Allows the output device to be changed, and the Windows notification area icon (aka system tray) to be enabled or disabled. When enabled, the Windows notification area icon supports basic control of the application via a context menu, and by single or double-clicking on the icon.
+### Hot Keys
+![Hot Keys](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_hotkeys.png)
+
+Allows hot keys to be defined for various control functions. When enabled, these hot keys are system-wide, and do not require the VUPlayer application to have the current input focus. The function keys (F1 - F24, excluding F12) are available to be assigned without modifiers. All other keys require a modifier (any combination of Ctrl, Alt & Shift).
+### MOD Music
+![MOD Music](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_mod.png)
+
+MOD music files originate on the Amiga computer, and contain a mix of sequencer and sample data. These files contain multiple channels, and the mixing method for the various formats can be controlled via the available options.
+### ReplayGain
+![ReplayGain](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_replaygain.png)
+
+ReplayGain is essentially a method of normalising the perceived volume levels across different tracks, i.e. the volume level of loud tracks is reduced whereas the volume level of quiet tracks is boosted. Due to the way audio files are usually mastered, enabling ReplayGain will tend to reduce overall volume levels. To counteract this, the pre-amp option can be used to provide an additional boost in volume levels, although this can negatively affect sound quality by clipping out loud peaks in the music. The Reset to defaults button will reset the options to reasonable values. When enabled, volume levels can be normalised per album or per track. If there is no ReplayGain album data available for a particular track, the volume level will be normalised per track.
+
+ReplayGain data is stored in the application database and can also be embedded in certain audio file formats (e.g. FLAC). If ReplayGain is enabled, and there is no ReplayGain data available for a track, a rough estimate will be calculated when the track is played. ReplayGain data can be calculated for any selected tracks via the main application menu or the playlist context menu.
+
+Please be aware that enabling ReplayGain only manipulates volume levels on playback, and does not permanently affect stored audio data in any way.
