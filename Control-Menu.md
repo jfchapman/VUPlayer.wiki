@@ -14,7 +14,7 @@ Skips the current playback position forwards by 5 seconds.
 ### Volume Control
 Allows the volume to be muted, decreased or increased.
 ### Pitch Control
-Allows the pitch to be reset, decreased, increased and allows the pitch range to be adjusted.
+Allows the pitch to be reset, decreased or increased, and allows the pitch range to be adjusted.
 ### Stop at Track End
 Selects whether to stop playback at the end of the current track.
 ### Fade Out
