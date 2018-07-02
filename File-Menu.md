@@ -3,6 +3,8 @@
 Creates a new playlist.
 ### Delete Playlist
 Deletes the currently selected playlist.
+### Rename Playlist
+Renames the currently selected playlist.
 ### Import Playlist
 Imports a playlist from M3U, PLS or VPL format.
 ### Export Playlist
@@ -13,6 +15,10 @@ Adds audio files from a folder (and all sub-folders) to the current playlist.
 Adds audio files to the current playlist.
 ### Remove Track(s)
 Removes the currently selected tracks from the current playlist.
+### Add to Favourites
+Adds the currently selected tracks to Favourites.
+### Add to Playlist
+Adds the currently selected tracks to the chosen playlist.
 ### Calculate ReplayGain
 Calculates ReplayGain values for the currently selected tracks. Track gain and peak values are calculated for each track. Album gain and peak values are calculated for any tracks with an album name defined.
 ### Refresh Media Library
