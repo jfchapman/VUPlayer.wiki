@@ -26,7 +26,7 @@ This displays the current playlist. The playlist can be sorted by clicking on a 
 
 Playlist columns can be shown or hidden by accessing the context menu. Clicking on an already highlighted playlist item will allow certain properties (e.g. Artist, Title, Album) to be edited. Opening up the [Track Information](https://github.com/jfchapman/VUPlayer/wiki/Track-Information) dialog allows multiple tracks to be edited at once, and also allows artwork to be chosen.
 ### Visual Display
-This displays one of 5 visuals:
+This displays one of 6 visuals:
 * Artwork
 * Peak Meter
 * Oscilloscope
