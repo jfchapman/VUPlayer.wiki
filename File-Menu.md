@@ -19,6 +19,10 @@ Removes the currently selected tracks from the current playlist.
 Adds the currently selected tracks to Favourites.
 ### Add to Playlist
 Adds the currently selected tracks to the chosen playlist.
+### Gracenote Album Query
+Retrieves information about the currently selected Audio CD.
+### Convert/Extract Tracks
+Displays the Convert/Extract Tracks dialog, which allows tracks to be converted  or extracted.
 ### Calculate ReplayGain
 Calculates ReplayGain values for the currently selected tracks. Track gain and peak values are calculated for each track. Album gain and peak values are calculated for any tracks with an album name defined.
 ### Refresh Media Library
