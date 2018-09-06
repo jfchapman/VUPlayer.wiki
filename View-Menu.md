@@ -18,4 +18,4 @@ Changes the columns which are shown on the playlist.
 ### Sort Playlist
 Sorts the playlist by the chosen attribute.
 ### Track Information
-Displays the Track Information dialog for the currently selected track(s).
+Displays the [Track Information](https://github.com/jfchapman/VUPlayer/wiki/Track-Information) dialog for the currently selected track(s).
