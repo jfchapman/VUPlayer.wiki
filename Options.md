@@ -5,7 +5,7 @@ The Options dialog allows various aspects of the VUPlayer application to be cust
 
 Allows the output device to be changed, and the Windows notification area icon (aka system tray) to be enabled or disabled.
 
-When enabled, Gracenote support allows Audio CD information to be downloaded from the internet.
+When enabled, Gracenote support allows Audio CD information to be retrieved from the internet.
 
 When enabled, the Windows notification area icon supports basic control of the application via a context menu, and by single or double-clicking on the icon.
 ### Hot Keys
