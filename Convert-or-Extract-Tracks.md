@@ -2,7 +2,7 @@
 
 ![Convert/Extract Tracks](https://github.com/jfchapman/VUPlayer/blob/master/wiki/convert.png)
 
-The Convert/Extract Tracks dialog allows tracks to be converted to a different audio format, or (when the currently selected playlist is an Audio CD) tracks to be extracted to disk from an Audio CD.
+The Convert/Extract Tracks dialog allows tracks to be converted to a different audio format, or (when the currently selected playlist is an Audio CD) tracks to be extracted to disk.
 
 The output folder for converted/extracted files can be chosen with the Browse button, and the file name formatting can be adjusted with the File Naming button.
 
