@@ -6,6 +6,6 @@ The Convert/Extract Tracks dialog allows tracks to be converted to a different a
 
 The output folder for converted/extracted files can be chosen with the Browse button, and the file name formatting can be adjusted with the File Naming button.
 
-The output format can be selected from the drop down list, and if the chosen format supports any specific encoding settings, the Configure button will be enabled.
+The output format can be selected from the drop down list, and if the chosen format supports any specific encoding settings, the Configure button can be used.
 
 Selecting the 'Add converted/extracted tracks to media library' option will add any converted/extracted tracks to the media library.
