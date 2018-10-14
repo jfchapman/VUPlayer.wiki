@@ -2,19 +2,19 @@
 ### New Playlist
 Creates a new playlist.
 ### Delete Playlist
-Deletes the currently selected playlist.
+Deletes the currently selected playlist (only enabled for manually generated user playlists).
 ### Rename Playlist
-Renames the currently selected playlist.
+Renames the currently selected playlist (only enabled for manually generated user playlists).
 ### Import Playlist
 Imports a playlist from M3U, PLS or VPL format.
 ### Export Playlist
 Exports the currently selected playlist to M3U or PLS format.
 ### Add Folder
-Adds audio files from a folder (and all sub-folders) to the current playlist.
+Adds audio files from a folder (and all sub-folders) to the currently selected user playlist. If a user playlist is not currently selected, a new one will be created, into which the added audio files will be placed.
 ### Add Tracks
-Adds audio files to the current playlist.
+Adds audio files to the currently selected user playlist. If a user playlist is not currently selected, a new one will be created, into which the added audio files will be placed.
 ### Remove Track(s)
-Removes the currently selected tracks from the current playlist.
+Removes the currently selected tracks from the current playlist (not enabled when browsing the Computer branch).
 ### Add to Favourites
 Adds the currently selected tracks to Favourites.
 ### Add to Playlist
