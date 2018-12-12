@@ -12,10 +12,11 @@ When enabled, the Windows notification area icon supports basic control of the a
 ![Hot Keys](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_hotkeys.png)
 
 Allows hot keys to be defined for various control functions. When enabled, these hot keys are system-wide, and do not require the VUPlayer application to have the current input focus. The function keys (F1 - F24, excluding F12) are available to be assigned without modifiers. All other keys require a modifier (any combination of Ctrl, Alt & Shift).
-### MOD Music
-![MOD Music](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_mod.png)
+### Mixing
+![Mixing](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_mod.png)
 
 MOD music files originate on the Amiga computer, and contain a mix of sequencer and sample data. These files contain multiple channels, and the mixing method for the various formats can be controlled via the available options.
+MIDI files require sample data in the form of a SoundFont file, the location of which can be specified by clicking on the Browse button.
 ### ReplayGain
 ![ReplayGain](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_replaygain.png)
 
