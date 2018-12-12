@@ -16,6 +16,7 @@ Allows hot keys to be defined for various control functions. When enabled, these
 ![Mixing](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_mod.png)
 
 MOD music files originate on the Amiga computer, and contain a mix of sequencer and sample data. These files contain multiple channels, and the mixing method for the various formats can be controlled via the available options.
+
 MIDI files require sample data in the form of a SoundFont file, the location of which can be specified by clicking on the Browse button.
 ### ReplayGain
 ![ReplayGain](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_replaygain.png)
