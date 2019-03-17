@@ -7,7 +7,7 @@ Allows the output device to be changed, and the Windows notification area icon (
 
 When Gracenote support is enabled, Audio CD information will be retrieved via the internet.
 
-When duplicate tracks are hidden for Artists/Albums/Genres/Years, only a single playlist entry will shown if there are multiple identical copies of a file in different locations. 
+When duplicate tracks are hidden for Artists/Albums/Genres/Years, only a single playlist entry will be shown if there are multiple identical copies of a file in different locations. 
 
 When enabled, the Windows notification area icon supports basic control of the application via a context menu, and by single or double-clicking on the icon.
 ### Hot Keys
