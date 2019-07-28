@@ -27,6 +27,9 @@ Displays the Convert/Extract Tracks dialog, which allows tracks to be converted 
 Calculates ReplayGain values for the currently selected tracks. Track gain and peak values are calculated for each track. Album gain and peak values are calculated for any tracks with an album name defined.
 ### Refresh Media Library
 Scans all tracks for updated information, and removes any missing tracks from the media library (this includes any files that cannot be accessed from network shares or removable drives).
+### Export Settings
+Exports the current application settings to file, for use when running in 'portable' mode (see [readme.txt]( 
+https://github.com/jfchapman/VUPlayer/blob/master/ReadMe.txt)).
 ### Options
 Displays the application settings.
 ### Exit
