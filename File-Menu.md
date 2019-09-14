@@ -23,8 +23,8 @@ Adds the currently selected tracks to the chosen playlist.
 Retrieves information about the currently selected Audio CD.
 ### Convert/Extract Tracks
 Displays the Convert/Extract Tracks dialog, which allows tracks to be converted to a different format or extracted from an Audio CD.
-### Calculate ReplayGain
-Calculates ReplayGain values for the currently selected tracks. Track gain and peak values are calculated for each track. Album gain and peak values are calculated for any tracks with an album name defined.
+### Calculate Loudness
+Calculates loudness values for the currently selected tracks. Track gain values are calculated for each track. Album gain values are calculated for any tracks with an album name defined.
 ### Refresh Media Library
 Scans all tracks for updated information, and removes any missing tracks from the media library (this includes any files that cannot be accessed from network shares or removable drives).
 ### Export Settings
