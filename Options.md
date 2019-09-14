@@ -25,7 +25,12 @@ MIDI files require sample data in the form of a SoundFont file, the location of 
 ### Loudness
 ![Loudness](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_loudness.png)
 
-Enabling loudness normalisation is essentially a method of achieving consistent volume levels across different tracks, i.e. the volume level of loud tracks is reduced whereas the volume level of quiet tracks is boosted. Due to the way audio files are usually mastered, enabling loudness normalisation will tend to reduce overall volume levels. To counteract this, the pre-amp option can be used to provide an additional boost (or further reduction) in volume levels, although this can negatively affect sound quality, when set too high, by clipping out loud peaks in the music. The Reset to defaults button will reset the options to reasonable values. When enabled, volume levels can be normalised per album or per track. If there is no loudness album data available for a particular track, the volume level will be normalised per track.
+Loudness normalisation is essentially a method of achieving consistent volume levels across different tracks, i.e. the volume level of loud tracks is reduced whereas the volume level of quiet tracks is boosted. Due to the way audio files are usually mastered, enabling normalisation will tend to reduce overall volume levels. To counteract this, the pre-amp option can be used to provide an additional boost (or further reduction) in volume levels, although this can negatively affect sound quality by clipping out loud peaks in the music, if set too high. The Reset to defaults button will reset the options to reasonable values. When enabled, volume levels can be normalised per album or per track. If there is no loudness album data available for a particular track, the volume level will be normalised per track.
+
+The following pre-amp values are equivalent to reference loudness:
+* +4 dB - target loudness used by some music streaming services (-14 LUFS)
+* +0 dB - reference loudness (-18 LUFS)
+* -5 dB - EBU R 128 (-23 LUFS)
 
 Loudness data is stored in the application database and can also be embedded in certain audio file formats (e.g. FLAC). If normalisation is enabled, and there is no loudness data available for a track, a rough estimate will be calculated when the track is played. Loudness data can be calculated for any selected tracks via the main application menu or the playlist context menu.
 
