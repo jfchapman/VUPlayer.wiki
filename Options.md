@@ -29,9 +29,7 @@ Loudness normalisation is essentially a method of achieving consistent volume le
 
 Loudness data is stored in the application database and can also be embedded in certain audio file formats (e.g. FLAC). If normalisation is enabled, and there is no loudness data available for a track, a rough estimate will be calculated when the track is played. Loudness data can be calculated for any selected tracks via the main application menu or the playlist context menu.
 
-Please be aware that enabling volume level adjustment only manipulates volume levels on playback, and does not permanently affect stored audio data in any way.
-
-Some pre-amp values and their loudness equivalents are as follows:
+Please be aware that enabling volume level adjustment only manipulates volume levels on playback, and does not permanently affect stored audio data in any way. Some example pre-amp values along with their loudness equivalents are as follows:
 * +4 dB - target loudness used by some music streaming services (-14 LUFS)
 * +0 dB - reference loudness (-18 LUFS)
 * -5 dB - EBU R 128 (-23 LUFS)
