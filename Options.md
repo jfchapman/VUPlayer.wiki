@@ -22,8 +22,8 @@ Allows hot keys to be defined for various control functions. When enabled, these
 MOD music files originate on the Amiga computer, and contain a mix of sequencer and sample data. These files contain multiple channels, and the mixing method for the various formats can be controlled via the available options.
 
 MIDI files require sample data in the form of a SoundFont file, the location of which can be specified by clicking on the Browse button.
-### ReplayGain
-![ReplayGain](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_replaygain.png)
+### Loudness
+![Loudness](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_loudness.png)
 
 ReplayGain is essentially a method of normalising the perceived volume levels across different tracks, i.e. the volume level of loud tracks is reduced whereas the volume level of quiet tracks is boosted. Due to the way audio files are usually mastered, enabling ReplayGain will tend to reduce overall volume levels. To counteract this, the pre-amp option can be used to provide an additional boost in volume levels, although this can negatively affect sound quality by clipping out loud peaks in the music. The Reset to defaults button will reset the options to reasonable values. When enabled, volume levels can be normalised per album or per track. If there is no ReplayGain album data available for a particular track, the volume level will be normalised per track.
 
