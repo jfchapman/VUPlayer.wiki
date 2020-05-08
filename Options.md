@@ -3,15 +3,43 @@ The Options dialog allows various aspects of the VUPlayer application to be cust
 ### General
 ![General Options](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_general.png)
 
-Allows the output device to be changed, and the Windows notification area icon (aka system tray) to be enabled or disabled.
+#### Output
+Allows the output mode and device to be changed. The available modes are:
 
+##### Shared Mode
+This is the standard output mode, and uses the selected device's default sample format. No advanced configuration is available.
+
+##### Exclusive Mode
+This output mode takes exclusive control of the selected device, and prevents all other application sounds from being heard. The following advanced options are supported:
+
+![Exclusive Mode Options](https://github.com/jfchapman/VUPlayer/blob/master/wiki/advanced_exclusive.png)
+
+The output device buffer length can be adjusted between 0 and 500 milliseconds. Using values that are too low or too high can lead to choppy audio playback. The default value is 100 milliseconds.
+
+The lead-in length when starting playback can be used to generate a length of silence, before the actual audio data is pushed through. Some devices have a lag when starting playback or switching sample formats, so using a lead-in can avoid the start of the track being clipped off. Lead-in lengths between 0 and 2000 milliseconds can be used, with the default value being 0 milliseconds.
+
+Tracks can either all be played using the output device's default sample rate, or using the original sample rate of each track. When using the original sample rate of each track, if the sample rate is not supported by the output device, the device's default sample rate will be used.
+
+##### ASIO
+This output mode is available if any ASIO drivers are detected on the system. The following advanced options are supported:
+
+![ASIO Options](https://github.com/jfchapman/VUPlayer/blob/master/wiki/advanced_asio.png)
+
+Tracks can either all be played using the specified default output sample rate, or using the original sample rate of each track. When using the original sample rate of each track, if the sample rate is not supported by the output device, the specified default output sample rate will be used.
+
+The lead-in length when starting playback can be used to generate a length of silence, before the actual audio data is pushed through. Some devices have a lag when starting playback or switching sample formats, so using a lead-in can avoid the start of the track being clipped off. Lead-in lengths between 0 and 2000 milliseconds can be used, with the default value being 0 milliseconds.
+
+Please consult your ASIO driver documentation for all other configuration options, such as buffer length. This application was tested using the ASIO4ALL driver.
+
+#### Miscellaneous
 When duplicate tracks are hidden for Artists/Albums/Genres/Years, only a single playlist entry will be shown if there are multiple identical copies of a file in different locations. 
 
 When [Gracenote](http://www.gracenote.com) support is enabled, Audio CD information will be retrieved via the internet.
 
 When Audioscrobbler support is enabled, information about the tracks that have been played ('scrobbles') will be sent to [Last.fm](https://www.last.fm). Note that this service requires a [Last.fm](https://www.last.fm) account, and requires the VUPlayer application to be authorised to access the user's account (by clicking on the 'Authorise' link).
 
-When enabled, the Windows notification area icon supports basic control of the application via a context menu, and by single or double-clicking on the icon.
+#### Notification Area
+When enabled, the Windows notification area icon (aka system tray) supports basic control of the application via a context menu, and by single or double-clicking on the icon.
 ### Hot Keys
 ![Hot Keys](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_hotkeys.png)
 
