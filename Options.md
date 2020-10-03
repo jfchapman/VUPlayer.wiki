@@ -34,8 +34,6 @@ Please consult your ASIO driver documentation for all other configuration option
 #### Miscellaneous
 When duplicate tracks are hidden for Artists/Albums/Genres/Years, only a single playlist entry will be shown if there are multiple identical copies of a file in different locations. 
 
-When [Gracenote](http://www.gracenote.com) support is enabled, Audio CD information will be retrieved via the internet.
-
 When Audioscrobbler support is enabled, information about the tracks that have been played ('scrobbles') will be sent to [Last.fm](https://www.last.fm). Note that this service requires a [Last.fm](https://www.last.fm) account, and requires the VUPlayer application to be authorised to access the user's account (by clicking on the 'Authorise' link).
 
 #### Notification Area
