@@ -19,8 +19,6 @@ Removes the currently selected tracks from the current playlist (not enabled whe
 Adds the currently selected tracks to Favourites.
 ### Add to Playlist
 Adds the currently selected tracks to the chosen playlist.
-### Gracenote Album Query
-Retrieves information about the currently selected Audio CD.
 ### Convert/Extract Tracks
 Displays the Convert/Extract Tracks dialog, which allows tracks to be converted to a different format or extracted from an Audio CD.
 ### Calculate Loudness
