@@ -3,8 +3,8 @@
 Changes the currently displayed visual, and allows the various visual specific settings to be changed.
 ### Progress Counter
 Changes the progress counter settings.
-### Toolbars
-Allows the various toolbars to be enabled or disabled. Note that even if a toolbar is enabled, it will not be displayed if there is not enough available space.
+### Toolbar
+Allows the various toolbars to be enabled or disabled, and the size of the toolbar to be changed. Note that even if a toolbar is enabled, it will not be displayed if there is not enough available space.
 ### Graphic Equalizer
 Shows or hides the Graphic Equalizer, which allows the audio output settings to be adjusted.
 ### Volume Control
