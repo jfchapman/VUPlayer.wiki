@@ -9,6 +9,8 @@ Renames the currently selected playlist (only enabled for manually generated use
 Imports a playlist from M3U, PLS or VPL format.
 ### Export Playlist
 Exports the currently selected playlist to M3U or PLS format.
+### Add Stream
+Adds an internet stream to the currently selected playlist.
 ### Add Folder
 Adds audio files from a folder (and all sub-folders) to the currently selected user playlist. If a user playlist is not currently selected, a new one will be created, into which the added audio files will be placed.
 ### Add Tracks
