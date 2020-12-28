@@ -13,6 +13,7 @@ This lists the various types of playlists under the following main branches:
 * Computer - folders, drives and Audio CD discs.
 * Playlists - manually generated user playlists.
 * Favourites - a playlist for storing favourite tracks.
+* Streams - all internet streams in the application media library.
 * All Tracks - all tracks in the application media library.
 * Artists - media library tracks grouped by artist.
 * Albums - media library tracks grouped by album title.
