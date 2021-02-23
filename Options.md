@@ -34,10 +34,15 @@ Please consult your ASIO driver documentation for all other configuration option
 #### Miscellaneous
 When duplicate tracks are hidden for Artists/Albums/Genres/Years, only a single playlist entry will be shown if there are multiple identical copies of a file in different locations. 
 
+When MusicBrainz support for Audio CD queries is enabled, metadata (including artwork, when available) for the Audio CD will be retrieved from the [MusicBrainz](https://musicbrainz.org/) service. 
+
 When Audioscrobbler support is enabled, information about the tracks that have been played ('scrobbles') will be sent to [Last.fm](https://www.last.fm). Note that this service requires a [Last.fm](https://www.last.fm) account, and requires the VUPlayer application to be authorised to access the user's account (by clicking on the 'Authorise' link).
 
 #### Notification Area
 When enabled, the Windows notification area icon (aka system tray) supports basic control of the application via a context menu, and by single or double-clicking on the icon.
+
+When the minimise to notification area option is selected, the application will minimise to the notification area instead of the Windows taskbar.
+
 ### Hot Keys
 ![Hot Keys](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_hotkeys.png)
 
