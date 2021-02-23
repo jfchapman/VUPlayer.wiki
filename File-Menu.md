@@ -22,7 +22,7 @@ Adds the currently selected tracks to Favourites.
 ### Add to Playlist
 Adds the currently selected tracks to the chosen playlist.
 ### MusicBrainz Query
-Queries the MusicBrainz service for Audio CD metadata.
+Queries the [MusicBrainz](https://musicbrainz.org/) service for Audio CD metadata.
 ### Convert/Extract Tracks
 Displays the Convert/Extract Tracks dialog, which allows tracks to be converted to a different format or extracted from an Audio CD.
 ### Calculate Loudness
