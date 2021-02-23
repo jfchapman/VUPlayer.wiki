@@ -66,4 +66,4 @@ Please be aware that enabling normalisation only manipulates volume levels on pl
 ### Artwork
 ![Artwork](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_artwork.png)
 
-Allows a custom placeholder image to be chosen, which will be displayed as the artwork visual (and in the Track Information dialog), for tracks which do not contain any artwork. Clicking on the Browse button will launch a file browser, allowing a custom image to be selected.
+Allows a custom placeholder image to be chosen, which will be displayed as the artwork visual (and in the Track Information dialog), for tracks which do not contain any artwork. Clicking on the Browse button will launch a file browser, allowing an image file to be selected. If a custom image is not chosen, a default predefined image will be shown.
