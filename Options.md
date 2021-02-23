@@ -42,7 +42,6 @@ When Audioscrobbler support is enabled, information about the tracks that have b
 When enabled, the Windows notification area icon (aka system tray) supports basic control of the application via a context menu, and by single or double-clicking on the icon.
 
 When the minimise to notification area option is selected, the application will minimise to the notification area instead of the Windows taskbar.
-
 ### Hot Keys
 ![Hot Keys](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_hotkeys.png)
 
@@ -64,3 +63,7 @@ Please be aware that enabling normalisation only manipulates volume levels on pl
 * +4 dB - target loudness used by some music streaming services (-14 LUFS)
 * +0 dB - reference loudness (-18 LUFS)
 * -5 dB - EBU R 128 (-23 LUFS)
+### Artwork
+![Artwork](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_artwork.png)
+
+Allows a custom placeholder image to be chosen, which will be displayed as the artwork visual (and in the Track Information dialog), for tracks which do not contain any artwork. Clicking on the Browse button will launch a file browser, allowing a custom image to be selected.
