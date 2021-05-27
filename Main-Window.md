@@ -39,7 +39,7 @@ This displays one of available visuals:
 * VU Meter (Mono)
 * VU Meter (Stereo)
 
-The context menu can be used to change the currently displayed visual, and to modify various visual specific settings. The visual display can be turned off entirely from the main application View Menu.
+The context menu can be used to change the currently displayed visual, and to modify various visual specific settings. The visual display can be turned off entirely from the main application View Menu. There is also a 'Hardware Acceleration' option which can be toggled on or off. When enabled, the visuals will use the graphics card (when available) to accelerate drawing operations.
 
 The Artwork visual displays artwork for the currently playing track, otherwise artwork for the currently selected playlist item is shown when playback is not active.
 
