@@ -39,7 +39,7 @@ When MusicBrainz support for Audio CD queries is enabled, metadata (including ar
 When Audioscrobbler support is enabled, information about the tracks that have been played ('scrobbles') will be sent to [Last.fm](https://www.last.fm). Note that this service requires a [Last.fm](https://www.last.fm) account, and requires the VUPlayer application to be authorised to access the user's account (by clicking on the 'Authorise' link).
 
 #### Notification Area
-When enabled, the Windows notification area icon (aka system tray) supports basic control of the application via a context menu, and by single or double-clicking on the icon.
+When enabled, the Windows notification area icon (aka system tray) supports basic control of the application via a context menu, and by single, double, triple, or quadruple-clicking on the icon.
 
 When the minimise to notification area option is selected, the application will minimise to the notification area instead of the Windows taskbar.
 ### Hot Keys
