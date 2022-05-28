@@ -3,7 +3,7 @@
 Starts playing the currently selected track, or pauses playback if currently playing.
 ### Stop
 Stops playback.
-### Back
+### Previous
 Selects the previous track in the playlist, or restarts playback at the beginning of the current track, depending on the current playback position.
 ### Next
 Selects the next track in the playlist.
