@@ -5,7 +5,7 @@ The main application window is shown above. The toolbar contains, from left to r
 * Seek Control
 * Progress Counter
 * Various Button Controls
-* Volume/Pitch Control
+* Volume/Pitch/Balance Control
 
 Underneath the toolbar, the main window is split up into three main areas. Dragging the divider between the Navigation & Playlist Display allows the relative sizes to be changed.
 ### Navigation Display
