@@ -5,12 +5,16 @@ Changes the currently displayed visual, and allows the various visual specific s
 Changes the progress counter settings.
 ### Toolbar
 Allows the individual toolbars to be enabled or disabled, and the size of the toolbar to be changed. Note that even if a toolbar is enabled, it will not be displayed if there is not enough available space.
+### Always on Top
+Shows the application window above all other (non-topmost) windows.
 ### Graphic Equalizer
 Shows or hides the Graphic Equalizer, which allows the audio output settings to be adjusted.
 ### Volume Control
 Displays the volume control in the toolbar.
 ### Pitch Control
 Displays the pitch control in the toolbar.
+### Balance Control
+Displays the balance control in the toolbar.
 ### Navigation Display
 Changes the branches which are shown on the navigation display (Favourites, Streams, All Tracks, Artists, Albums, Genres & Years). Also allows the navigation display font and colours to be changed.
 ### Playlist Display
