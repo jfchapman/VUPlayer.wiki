@@ -34,14 +34,24 @@ Please consult your ASIO driver documentation for all other configuration option
 #### Miscellaneous
 When duplicate tracks are hidden for Artists/Albums/Genres/Years, only a single playlist entry will be shown if there are multiple identical copies of a file in different locations. 
 
+When the option to retain the 'Stop at Track End' setting is enabled, the setting will not be reset when playback stops, and the current setting will be retained when the application restarts.
+
+When the option to retain pitch and balance levels is enabled, the current levels will be retained when the application restarts.
+
+#### Remote Services
 When MusicBrainz support for Audio CD queries is enabled, metadata (including artwork, when available) for the Audio CD will be retrieved from the [MusicBrainz](https://musicbrainz.org/) service. 
 
 When Audioscrobbler support is enabled, information about the tracks that have been played ('scrobbles') will be sent to [Last.fm](https://www.last.fm). Note that this service requires a [Last.fm](https://www.last.fm) account, and requires the VUPlayer application to be authorised to access the user's account (by clicking on the 'Authorise' link).
+### Taskbar
+![Hot Keys](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_taskbar.png)
 
 #### Notification Area
 When enabled, the Windows notification area icon (aka system tray) supports basic control of the application via a context menu, and by single, double, triple, or quadruple-clicking on the icon.
 
 When the minimise to notification area option is selected, the application will minimise to the notification area instead of the Windows taskbar.
+
+#### Thumbnail Preview (requires Windows 10 or later)
+Allows the toolbar button colour in the thumbnail preview window to be changed.
 ### Hot Keys
 ![Hot Keys](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_hotkeys.png)
 
