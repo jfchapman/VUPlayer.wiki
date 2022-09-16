@@ -44,7 +44,7 @@ When MusicBrainz support for Audio CD queries is enabled, metadata (including ar
 When Audioscrobbler support is enabled, information about the tracks that have been played ('scrobbles') will be sent to [Last.fm](https://www.last.fm). Note that this service requires a [Last.fm](https://www.last.fm) account, and requires the VUPlayer application to be authorised to access the user's account (by clicking on the 'Authorise' link).
 
 #### Tagging
-When the option to update file tags is enabled, any changes to the file's metadata are written to file (if the file format supports it). If this option is enabled, there is also a secondary option to preserve the last modified file time when updating tags.
+When the option to update file tags is enabled, any changes to a file's metadata are written to file (if the file format supports it). If this option is enabled, there is also a secondary option to preserve the last modified file time when updating tags.
 ### Taskbar
 ![Hot Keys](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_taskbar.png)
 
