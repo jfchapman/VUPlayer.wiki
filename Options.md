@@ -42,6 +42,9 @@ When the option to retain pitch and balance levels is enabled, the current level
 When MusicBrainz support for Audio CD queries is enabled, metadata (including artwork, when available) for the Audio CD will be retrieved from the [MusicBrainz](https://musicbrainz.org/) service. 
 
 When Audioscrobbler support is enabled, information about the tracks that have been played ('scrobbles') will be sent to [Last.fm](https://www.last.fm). Note that this service requires a [Last.fm](https://www.last.fm) account, and requires the VUPlayer application to be authorised to access the user's account (by clicking on the 'Authorise' link).
+
+#### Tagging
+When the option to update file tags when editing metadata is enabled, when editing a file's metadata any changes are written to file (if the file format supports it). If this option is enabled, there is a secondary option to preserve the last modified time when writing tags to the file.
 ### Taskbar
 ![Hot Keys](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_taskbar.png)
 
@@ -50,8 +53,8 @@ When enabled, the Windows notification area icon (aka system tray) supports basi
 
 When the minimise to notification area option is selected, the application will minimise to the notification area instead of the Windows taskbar.
 
-#### Thumbnail Preview (requires Windows 10 or later)
-Allows the toolbar button colour in the thumbnail preview window to be changed.
+#### Taskbar Button (requires Windows 10 or later)
+Allows a progress bar to be displayed, and the toolbar button colour in the thumbnail preview window to be changed.
 ### Hot Keys
 ![Hot Keys](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_hotkeys.png)
 
