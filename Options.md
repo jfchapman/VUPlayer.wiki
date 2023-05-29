@@ -62,7 +62,7 @@ Allows hot keys to be defined for various control functions. When enabled, these
 ### Mixing
 ![Mixing](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_mod.png)
 
-MOD music files originate on the Amiga computer, and contain a mix of sequencer and sample data. These files contain multiple channels, and the mixing method for the various formats can be controlled via the available options.
+MOD music files originate on the Amiga computer, and contain a mix of sequencer and sample data. These files (and their derivatives) contain multiple channels, and the mixing rate and preferred decoder for these types of files can be selected from the available options. Clicking on the Decoder settings button can be used to further configure mixing options specific to each decoder.
 
 MIDI files require sample data in the form of a SoundFont file, the location of which can be specified by clicking on the Browse button.
 ### Loudness
