@@ -60,15 +60,13 @@ Allows a progress bar to be displayed, and the toolbar button colour in the thum
 
 Allows hot keys to be defined for various control functions. When enabled, these hot keys are system-wide, and do not require the VUPlayer application to have the current input focus. The function keys (F1 - F24, excluding F12) are available to be assigned without modifiers. All other keys require a modifier (any combination of Ctrl, Alt & Shift).
 ### Mixing
-![Mixing](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_mod.png)
-
+![Mixing](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_mixing.png)
+#### MOD Music
 MOD music files originate on the Amiga computer, and contain a mix of sequencer and sample data. These files (and their derivatives) contain multiple channels, and the mixing rate and preferred decoder for these types of files can be selected from the available options. Clicking on the Decoder settings button can be used to further configure mixing options specific to each decoder.
-
+#### MIDI SoundFont
 MIDI files require sample data in the form of a SoundFont file, the location of which can be specified by clicking on the Browse button.
-### Loudness
-![Loudness](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_loudness.png)
-
-Loudness normalisation is essentially a method of achieving consistent volume levels across different tracks, i.e. the volume level of loud tracks is reduced whereas the volume level of quiet tracks is boosted. Due to the way audio files are usually mastered, enabling normalisation will tend to reduce overall volume levels. To counteract this, the pre-amp option can be used to provide an additional boost (or further reduction) in volume levels, although at high levels this can negatively affect sound quality by clipping out loud peaks in the music. The Reset to defaults button will reset the options to reasonable values. When enabled, volume levels can be normalised per album or per track. If there is no loudness album data available for a particular track, the volume level will be normalised per track.
+#### Loudness Normalisation
+Loudness normalisation is essentially a method of achieving consistent volume levels across different tracks, i.e. the volume level of loud tracks is reduced whereas the volume level of quiet tracks is boosted. Due to the way audio files are usually mastered, enabling normalisation will tend to reduce overall volume levels. To counteract this, the pre-amp option can be used to provide an additional boost (or further reduction) in volume levels, although at high levels this can negatively affect sound quality by clipping out loud peaks in the music. When the option to use album gain is enabled, volume levels will be normalised per album, if appropriate metadata is available (if metadata is not available, the volume level will be normalised per track).
 
 Loudness data is stored in the application database and can also be embedded in certain audio file formats (e.g. FLAC). If normalisation is enabled, and there is no loudness data available for a track, a rough estimate will be calculated when the track is played. Loudness data can be calculated for any selected tracks via the main application menu or the playlist context menu.
 
