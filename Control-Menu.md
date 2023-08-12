@@ -23,6 +23,8 @@ Fades out the current track and stops playback.
 Fades out the current track into the next track in the playlist.
 ### Crossfade Tracks
 Toggles the crossfading of tracks on or off. When enabled, the volume level of the current track is monitored, and when it drops to a certain level, it is faded out into the next track in the playlist.
+### Loudness Normalisation
+Toggles loudness normalisation on or off.
 ### Random Play
 Toggles random playback on or off.
 ### Repeat Track
