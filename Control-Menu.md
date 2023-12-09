@@ -15,6 +15,17 @@ Skips the current playback position forwards by 5 seconds.
 Allows the volume to be muted, decreased or increased.
 ### Pitch Control
 Allows the pitch to be reset, decreased or increased, and allows the pitch range to be adjusted.
+### Balance Control
+Allows the left/right balance to be adjusted or reset.
+### Follow Track Selection
+By default, when reaching the end of the currently playing track, playback will continue with the next track in the playlist, regardless of the currently displayed playlist or selected track.
+
+When 'Follow Track Selection' mode is enabled, playback flow will mimic legacy application behaviour from the olden days, so that when reaching the end of the currently playing track:
+* If the currently playing track is selected, playback will continue with the next track in the playlist, and the next track will be selected.
+* If the currently playing track is not selected, playback will continue with the next selected track in the currently displayed playlist.
+* If no tracks are selected, playback will stop.
+
+Be aware that the current state of the 'Stop at Track End', 'Fade Out', 'Fade to Next Track', 'Crossfade Tracks', 'Random Play' & 'Repeat Track' settings below will override the flow of playback, regardless of the 'Follow Track Selection' setting.
 ### Stop at Track End
 Selects whether to stop playback at the end of the current track.
 ### Fade Out
