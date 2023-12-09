@@ -20,7 +20,7 @@ Allows the left/right balance to be adjusted or reset.
 ### Follow Track Selection
 By default, when reaching the end of the currently playing track, playback will continue with the next track in the playlist, regardless of the currently displayed playlist or selected track.
 
-When 'Follow Track Selection' mode is enabled, playback flow will mimic legacy application behaviour from the olden days, so that when reaching the end of the currently playing track:
+When the 'Follow Track Selection' setting is enabled, playback flow will mimic legacy application behaviour from the olden days, so that when reaching the end of the currently playing track:
 * If the currently playing track is selected, playback will continue with the next track in the playlist, and the next track will be selected.
 * If the currently playing track is not selected, playback will continue with the next selected track in the currently displayed playlist.
 * If no tracks are selected, playback will stop.
