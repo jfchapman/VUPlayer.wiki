@@ -32,16 +32,16 @@ The lead-in length when starting playback can be used to generate a length of si
 Please consult your ASIO driver documentation for all other configuration options, such as buffer length. This application was tested using the ASIO4ALL driver.
 
 #### Miscellaneous
-During playback, the format of the text displayed in the application title bar can be chosen from the available list options.
+During playback, the format of the text displayed in the application title bar can be chosen from the available options.
 
-When duplicate tracks are hidden for Artists/Albums/Genres/Years, only a single playlist entry will be shown if there are multiple identical copies of a file in different locations. 
+When duplicate tracks are hidden for tag-based playlists (Artists, Albums, Publishers, Composers, Conductors, Genres & Years), only a single playlist entry will be shown if there are multiple identical copies of a file in different locations. 
 
 When the option to retain the 'Stop at Track End' setting is enabled, the setting will not be reset when playback stops, and the current setting will be retained when the application restarts.
 
 When the option to retain pitch and balance levels is enabled, the current levels will be retained when the application restarts.
 
-#### Remote Services
-When MusicBrainz support for Audio CD queries is enabled, metadata (including artwork, when available) for the Audio CD will be retrieved from the [MusicBrainz](https://musicbrainz.org/) service. 
+#### Online Services
+When MusicBrainz support for CD audio discs & cue sheets is enabled, metadata (including artwork, when available) will be retrieved from the [MusicBrainz](https://musicbrainz.org/) service when a new CD audio disc is loaded, or when a cue sheet is imported. 
 
 When Audioscrobbler support is enabled, information about the tracks that have been played ('scrobbles') will be sent to [Last.fm](https://www.last.fm). Note that this service requires a [Last.fm](https://www.last.fm) account, and requires the VUPlayer application to be authorised to access the user's account (by clicking on the 'Authorise' link).
 
