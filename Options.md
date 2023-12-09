@@ -41,7 +41,7 @@ When the option to retain the 'Stop at Track End' setting is enabled, the settin
 When the option to retain pitch and balance levels is enabled, the current levels will be retained when the application restarts.
 
 #### Online Services
-When MusicBrainz support for CD audio discs & cue sheets is enabled, metadata (including artwork, when available) will be retrieved from the [MusicBrainz](https://musicbrainz.org/) service when a new CD audio disc is loaded, or when a cue sheet is imported. 
+When MusicBrainz support for CD audio discs & cue sheets is enabled, metadata (including artwork, when available) will be retrieved from the [MusicBrainz](https://musicbrainz.org/) service when a new CD audio disc is loaded, or when a (suitable) cue sheet is imported. 
 
 When Audioscrobbler support is enabled, information about the tracks that have been played ('scrobbles') will be sent to [Last.fm](https://www.last.fm). Note that this service requires a [Last.fm](https://www.last.fm) account, and requires the VUPlayer application to be authorised to access the user's account (by clicking on the 'Authorise' link).
 
