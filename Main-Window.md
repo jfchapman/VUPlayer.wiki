@@ -17,6 +17,9 @@ This lists the various types of playlists under the following main branches:
 * All Tracks - all tracks in the application media library.
 * Artists - media library tracks grouped by artist.
 * Albums - media library tracks grouped by album title.
+* Publishers - media library tracks grouped by publisher.
+* Composers - media library tracks grouped by composer.
+* Conductors - media library tracks grouped by conductor.
 * Genres - media library tracks grouped by genre.
 * Years - media library tracks grouped by year.
 
