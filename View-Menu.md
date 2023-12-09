@@ -16,7 +16,7 @@ Displays the pitch control in the toolbar.
 ### Balance Control
 Displays the balance control in the toolbar.
 ### Navigation Display
-Changes the branches which are shown on the navigation display (Favourites, Streams, All Tracks, Artists, Albums, Genres & Years). Also allows the navigation display font and colours to be changed.
+Changes the branches which are shown on the navigation display (Favourites, Streams, All Tracks, Artists, Albums, Publishers, Composers, Conductors,  Genres & Years). Also allows the navigation display font and colours to be changed.
 ### Playlist Display
 Changes the playlist font and colours.
 ### Playlist Columns
