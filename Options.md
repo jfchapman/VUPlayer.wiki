@@ -32,6 +32,8 @@ The lead-in length when starting playback can be used to generate a length of si
 Please consult your ASIO driver documentation for all other configuration options, such as buffer length. This application was tested using the ASIO4ALL driver.
 
 #### Miscellaneous
+During playback, the format of the text displayed in the application title bar can be set using the available list options.
+
 When duplicate tracks are hidden for Artists/Albums/Genres/Years, only a single playlist entry will be shown if there are multiple identical copies of a file in different locations. 
 
 When the option to retain the 'Stop at Track End' setting is enabled, the setting will not be reset when playback stops, and the current setting will be retained when the application restarts.
