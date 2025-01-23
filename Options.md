@@ -18,14 +18,14 @@ The output device buffer length can be adjusted between 0 and 500 milliseconds. 
 
 The lead-in length when starting playback can be used to generate a length of silence, before the actual audio data is pushed through. Some devices have a lag when starting playback or switching sample formats, so using a lead-in can avoid the start of the track being clipped off. Lead-in lengths between 0 and 2000 milliseconds can be used, with the default value being 0 milliseconds.
 
-Tracks can either all be played using the output device's default sample rate, or using the original sample rate of each track. When using the original sample rate of each track, if the sample rate is not supported by the output device, the device's default sample rate will be used.
+Tracks can either all be played using the output device's default sample rate, or using the original sample rate of each track. Note that if the resampling option is enabled, the original sample rate will instead be taken to be the chosen resampling format. When using the original sample rate, if the sample rate is not supported by the output device, the device's default sample rate will be used.
 
 ##### ASIO
 This output mode is available if any ASIO drivers are detected on the system. The following advanced options are supported:
 
 ![ASIO Options](https://github.com/jfchapman/VUPlayer/blob/master/wiki/advanced_asio.png)
 
-Tracks can either all be played using the specified default output sample rate, or using the original sample rate of each track. When using the original sample rate of each track, if the sample rate is not supported by the output device, the specified default output sample rate will be used.
+Tracks can either all be played using the specified default output sample rate, or using the original sample rate of each track. Note that if the resampling option is enabled, the original sample rate will instead be taken to be the chosen resampling format. When using the original sample rate, if the sample rate is not supported by the output device, the specified default output sample rate will be used.
 
 The lead-in length when starting playback can be used to generate a length of silence, before the actual audio data is pushed through. Some devices have a lag when starting playback or switching sample formats, so using a lead-in can avoid the start of the track being clipped off. Lead-in lengths between 0 and 2000 milliseconds can be used, with the default value being 0 milliseconds.
 
@@ -76,6 +76,8 @@ Please be aware that enabling normalisation only manipulates volume levels on pl
 * +4 dB - target loudness used by some music streaming services (-14 LUFS)
 * +0 dB - reference loudness (-18 LUFS)
 * -5 dB - EBU R 128 (-23 LUFS)
+#### Resampling
+When enabled, all output will be resampled to the chosen sample format. This is primarily useful to allow crossfading between tracks with different sample formats. Note that this option only applies to playback, and does not affect converting or extracting tracks. Changing this option will stop any playback.
 ### Artwork
 ![Artwork](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_artwork.png)
 
