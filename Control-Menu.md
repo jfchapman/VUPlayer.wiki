@@ -23,7 +23,7 @@ By default, when reaching the end of the currently playing track, playback will 
 When the 'Follow Track Selection' setting is enabled, playback flow will mimic legacy application behaviour from the olden days, so that when reaching the end of the currently playing track:
 * If the currently playing track is selected, playback will continue with the next track in the playlist, and the next track will be selected.
 * If the currently playing track is not selected, playback will continue with the next selected track in the currently displayed playlist.
-* If no tracks are selected, playback will continue with the next track in the currently active playlist, unless the current track is the last track, in which case playback will stop.
+* If no tracks are selected, playback will continue with the next track in the currently playing playlist, unless the current track is the last track, in which case playback will stop.
 
 Be aware that the current state of the 'Stop at Track End', 'Fade Out', 'Fade to Next Track', 'Crossfade Tracks', 'Random Play' & 'Repeat Track' settings below will override the flow of playback, regardless of the 'Follow Track Selection' setting.
 ### Stop at Track End
