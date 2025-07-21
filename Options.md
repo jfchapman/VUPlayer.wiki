@@ -32,6 +32,8 @@ The lead-in length when starting playback can be used to generate a length of si
 Please consult your ASIO driver documentation for all other configuration options, such as buffer length. This application was tested using the ASIO4ALL driver.
 
 #### Miscellaneous
+On application startup, this option allows playback to be resumed (or paused) from the last position.
+
 During playback, the format of the text displayed in the application title bar can be chosen from the available options.
 
 When duplicate tracks are hidden for tag-based playlists (Artists, Albums, Publishers, Composers, Conductors, Genres & Years), only a single playlist entry will be shown if there are multiple identical copies of a file in different locations. 
