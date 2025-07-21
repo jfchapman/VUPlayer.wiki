@@ -66,7 +66,7 @@ Allows hot keys to be defined for various control functions. When enabled, these
 ### Mixing
 ![Mixing](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_mixing.png)
 #### Decoding
-The PCM sample rate for converting Direct Stream Digital (DSD) files can be selected from the available options. RAW output or DSD over PCM (DoP) is not supported.
+The sample rate to use for Direct Stream Digital (DSD) files can be selected from the available options. RAW output or DSD over PCM (DoP) is not supported.
 
 MOD music files originate on the Amiga computer, and contain a mix of sequencer and sample data. These files (and their derivatives) contain multiple channels, and the sample rate and preferred decoder for these types of files can be selected from the available options. Clicking on the Decoder settings button can be used to further configure mixing options specific to each decoder.
 #### MIDI SoundFont
