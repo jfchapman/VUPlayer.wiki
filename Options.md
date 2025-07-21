@@ -32,7 +32,7 @@ The lead-in length when starting playback can be used to generate a length of si
 Please consult your ASIO driver documentation for all other configuration options, such as buffer length. This application was tested using the ASIO4ALL driver.
 
 #### Miscellaneous
-On application startup, this option allows playback to be resumed (or paused) from the last position.
+On application startup, this option allows playback to be resumed (or paused) from the last saved position.
 
 During playback, the format of the text displayed in the application title bar can be chosen from the available options.
 
@@ -65,8 +65,10 @@ Allows a progress bar to be displayed, and the toolbar button colour in the thum
 Allows hot keys to be defined for various control functions. When enabled, these hot keys are system-wide, and do not require the VUPlayer application to have the current input focus. The function keys (F1 - F24, excluding F12) are available to be assigned without modifiers. All other keys require a modifier (any combination of Ctrl, Alt & Shift).
 ### Mixing
 ![Mixing](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_mixing.png)
-#### MOD Music
-MOD music files originate on the Amiga computer, and contain a mix of sequencer and sample data. These files (and their derivatives) contain multiple channels, and the mixing rate and preferred decoder for these types of files can be selected from the available options. Clicking on the Decoder settings button can be used to further configure mixing options specific to each decoder.
+#### Decoding
+The PCM sample rate for converting Direct Stream Digital (DSD) files can be selected from the available options. RAW output or DSD over PCM (DoP) is not supported.
+
+MOD music files originate on the Amiga computer, and contain a mix of sequencer and sample data. These files (and their derivatives) contain multiple channels, and the sample rate and preferred decoder for these types of files can be selected from the available options. Clicking on the Decoder settings button can be used to further configure mixing options specific to each decoder.
 #### MIDI SoundFont
 MIDI files require sample data in the form of a SoundFont file, the location of which can be specified by clicking on the Browse button.
 #### Loudness Normalisation
