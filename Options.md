@@ -22,6 +22,8 @@ Tracks can either all be played using the output device's default sample rate, o
 
 Enabling event-driven buffering allows the device to request audio data, as opposed to the application pushing data to the device on a periodic basis. This reduces latency, and may improve performance, depending on the device. Some devices may not support event-driven buffering, in which case the application will fall back to using the standard timer-based buffering method.
 
+Exclusive mode settings are stored on a per-device basis.
+
 ##### ASIO
 This output mode is available if any ASIO drivers are detected on the system. The following advanced options are supported:
 
@@ -32,6 +34,8 @@ Tracks can either all be played using the specified default output sample rate, 
 The lead-in length when starting playback can be used to generate a length of silence, before the actual audio data is pushed through. Some devices have a lag when starting playback or switching sample formats, so using a lead-in can avoid the start of the track being clipped off. Lead-in lengths between 0 and 2000 milliseconds can be used, with the default value being 0 milliseconds.
 
 Please consult your ASIO driver documentation for all other configuration options, such as buffer length. This application was tested using the ASIO4ALL driver.
+
+ASIO settings are stored on a per-device basis. Use the driver control panel button to adjust other driver specific settings.
 
 #### Miscellaneous
 On application startup, this option allows playback to be resumed (or paused) from the last saved position.
