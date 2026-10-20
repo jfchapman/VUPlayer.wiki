@@ -64,7 +64,7 @@ When enabled, the Windows notification area icon (aka system tray) supports basi
 When the minimise to notification area option is selected, the application will minimise to the notification area instead of the Windows taskbar.
 
 #### Taskbar Button (requires Windows 10 or later)
-Allows a progress bar to be displayed, and the toolbar button colour in the thumbnail preview window to be changed.
+Allows a progress bar to be displayed on the application's Windows taskbar button. The thumbnail toolbar button colour can either be chosen, or set to use the Windows system colours.
 ### Hot Keys
 ![Hot Keys](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_hotkeys.png)
 
