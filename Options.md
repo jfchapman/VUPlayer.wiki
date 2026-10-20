@@ -20,7 +20,7 @@ The lead-in length when starting playback can be used to generate a length of si
 
 Tracks can either all be played using the output device's default sample rate, or using the original sample rate of each track. Note that if the resampling option is enabled, the original sample rate will instead be taken to be the chosen resampling format. When using the original sample rate, if the sample rate is not supported by the output device, the device's default sample rate will be used.
 
-Enabling event-driven buffering allows the device to request audio data, rather than the application pushing data to the device buffer on a periodic basis. This reduces latency, and may improve performance, depending on the device. Some devices may not support event-driven buffering, in which case the application will fall back to using the standard timer-based buffering method.
+Enabling event-driven buffering allows the device to request audio data, as opposed to the application pushing data to the device on a periodic basis. This reduces latency, and may improve performance, depending on the device. Some devices may not support event-driven buffering, in which case the application will fall back to using the standard timer-based buffering method.
 
 ##### ASIO
 This output mode is available if any ASIO drivers are detected on the system. The following advanced options are supported:
