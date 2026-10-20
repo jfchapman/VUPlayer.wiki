@@ -33,6 +33,8 @@ The other main branches contain playlists which are automatically maintained in 
 This displays the current playlist. The playlist can be sorted by clicking on a column header. Tracks can also be dragged around to change the playlist order. Double clicking on a track or pressing the Return/Enter key will start playback. If the currently selected playlist is not an automatically generated playlist, pressing the Delete key will remove the currently selected tracks from the playlist.
 
 Playlist columns can be shown or hidden by accessing the context menu. Clicking on an already highlighted playlist item will allow certain properties (e.g. Artist, Title, Album) to be edited. Opening up the [Track Information](https://github.com/jfchapman/VUPlayer/wiki/Track-Information) dialog allows multiple tracks to be edited at once, and also allows artwork to be chosen.
+
+Above the playlist is a search bar which can be used to filter the displayed tracks.
 ### Visual Display
 This displays one of available visuals:
 * Artwork
