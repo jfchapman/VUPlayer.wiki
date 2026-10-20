@@ -20,7 +20,7 @@ Displays the balance control in the toolbar.
 ### Navigation Display
 Changes the branches which are shown on the navigation display (Favourites, Streams, All Tracks, Artists, Albums, Publishers, Composers, Conductors,  Genres & Years). Also allows the navigation display font and colours to be changed, and whether hidden folders are shown.
 ### Search Bar
-Shows or hides the search bar, which can be used to filter the tracks shown in the current playlist. The title, artist, album, genre, composer, conductor, publisher & year properties are included in the search filter.
+Shows or hides the search bar, which can be used to filter the tracks shown in the current playlist. The title, artist, album, genre, composer, conductor, publisher & year properties are included in the search filter. Note that the Ctrl+F shortcut will always show (if not shown) and set focus to the search bar.
 ### Playlist Display
 Changes the playlist font and colours.
 ### Playlist Columns
