@@ -67,7 +67,7 @@ When the minimise to notification area option is selected, the application will 
 Allows a progress bar to be displayed on the Windows taskbar button. The thumbnail toolbar button colour can either be chosen, or set to use the Windows system colours.
 
 #### Windows Media Controls (requires Windows 10 or later)
-Enabling Windows media controls allows Windows to show the current track, and allows the application to respond to the Play/Pause, Next and Previous media keys.
+Enabling Windows media controls allows Windows to show the current track, and allows the application to respond to the Play/Pause, Next & Previous media keys.
 
 ### Hot Keys
 ![Hot Keys](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_hotkeys.png)
