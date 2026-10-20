@@ -1,4 +1,4 @@
-## VUPlayer 4.24
+## VUPlayer 4.25
 
 ![VUPlayer](https://github.com/jfchapman/VUPlayer/blob/master/wiki/vuplayer.png)
 
