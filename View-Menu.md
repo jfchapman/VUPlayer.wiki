@@ -1,4 +1,6 @@
 ## View Menu
+### Theme
+Allows the application to use light mode, dark mode, or to follow the Windows system colour theme. Custom colours can be chosen for various user interface elements, and can be reset to default values, on a per-theme basis.
 ### Visual
 Changes the currently displayed visual, and allows the various visual specific settings to be changed.
 ### Progress Counter
