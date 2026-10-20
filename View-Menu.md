@@ -1,6 +1,6 @@
 ## View Menu
 ### Theme
-Allows the application to use light mode, dark mode, or to follow the Windows system colour theme. Custom colours can be chosen for various user interface elements, and can be reset to default values, on a per-theme basis.
+Allows the application to use light mode, dark mode, or follow the Windows system colour theme. Custom colours can be chosen for various user interface elements, and can be reset to default values, on a per-theme basis.
 ### Visual
 Changes the currently displayed visual, and allows the various visual specific settings to be changed.
 ### Progress Counter
@@ -19,6 +19,8 @@ Displays the pitch control in the toolbar.
 Displays the balance control in the toolbar.
 ### Navigation Display
 Changes the branches which are shown on the navigation display (Favourites, Streams, All Tracks, Artists, Albums, Publishers, Composers, Conductors,  Genres & Years). Also allows the navigation display font and colours to be changed, and whether hidden folders are shown.
+### Search Bar
+Shows or hides the search bar, which can be used to filter the tracks shown in the current playlist. The title, artist, album, genre, composer, conductor, publisher & year properties are included in the search filter.
 ### Playlist Display
 Changes the playlist font and colours.
 ### Playlist Columns
