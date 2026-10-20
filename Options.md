@@ -69,7 +69,7 @@ Allows a progress bar to be displayed on the Windows taskbar button. The thumbna
 #### Windows Media Controls (requires Windows 10 or later)
 Enabling Windows media controls allows Windows to show the current track, and allows the application to respond to the Play/Pause, Next & Previous media keys.
 
-![Windows Media Controls](https://github.com/jfchapman/VUPlayer/blob/master/wiki/windows_media_controls.png)
+<img src="https://github.com/jfchapman/VUPlayer/blob/master/wiki/windows_media_controls.png" width="320">
 
 ### Hot Keys
 ![Hot Keys](https://github.com/jfchapman/VUPlayer/blob/master/wiki/options_hotkeys.png)
